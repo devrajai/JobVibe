@@ -1,6 +1,50 @@
 {
- "fetched": "03 Nov 2026",
+ "fetched": "03 Dec 2026",
  "jobs": [
+  {
+   "t": "Senior Executive Assistant - EPD Leadership",
+   "o": "Atlan",
+   "cat": "IT & Data",
+   "city": "India",
+   "type": "Private",
+   "mode": "Remote",
+   "el": "grad",
+   "sal": 0,
+   "salTxt": "Not disclosed",
+   "exp": 0,
+   "days": 0,
+   "sk": [
+    "Senior Executive Assistant",
+    "EPD Leadership"
+   ],
+   "safe": 0,
+   "ver": 1,
+   "live": 1,
+   "url": "https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044",
+   "src": "ashby:atlan"
+  },
+  {
+   "t": "AI Native Builder - Frontend",
+   "o": "Atlan",
+   "cat": "IT & Data",
+   "city": "India",
+   "type": "Private",
+   "mode": "Remote",
+   "el": "grad",
+   "sal": 0,
+   "salTxt": "Not disclosed",
+   "exp": 0,
+   "days": 7,
+   "sk": [
+    "AI Native Builder",
+    "Frontend"
+   ],
+   "safe": 0,
+   "ver": 1,
+   "live": 1,
+   "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
+   "src": "ashby:atlan"
+  },
   {
    "t": "Product Support Specialist",
    "o": "Notion",
@@ -12,7 +56,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 0,
+   "days": 30,
    "sk": [
     "Product Support Specialist"
    ],
@@ -21,28 +65,6 @@
    "live": 1,
    "url": "https://jobs.ashbyhq.com/notion/3339493a-ee21-49f3-ab09-e1f8ba8f1b92",
    "src": "ashby:notion"
-  },
-  {
-   "t": "Principal Software Engineer - Agent & App Platform",
-   "o": "Atlan",
-   "cat": "IT & Data",
-   "city": "India",
-   "type": "Private",
-   "mode": "Remote",
-   "el": "grad",
-   "sal": 0,
-   "salTxt": "Not disclosed",
-   "exp": 0,
-   "days": 3,
-   "sk": [
-    "Principal Software Engineer",
-    "Agent & App Platform"
-   ],
-   "safe": 0,
-   "ver": 1,
-   "live": 1,
-   "url": "https://jobs.ashbyhq.com/atlan/9ba81415-2033-4b72-af4a-d9d2f288abaa",
-   "src": "ashby:atlan"
   },
   {
    "t": "AI Native Builder/Architect",
@@ -55,7 +77,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 8,
+   "days": 38,
    "sk": [
     "AI Native Builder",
     "Architect"
@@ -77,7 +99,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 10,
+   "days": 41,
    "sk": [
     "Staff Software Engineer",
     "Infrastructure"
@@ -99,7 +121,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 49,
+   "days": 79,
    "sk": [
     "Forward Deployed Engineer",
     "India"
@@ -109,27 +131,6 @@
    "live": 1,
    "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
    "src": "ashby:notion"
-  },
-  {
-   "t": "Associate Business Development Representative",
-   "o": "Atlan",
-   "cat": "Sales & Marketing",
-   "city": "India",
-   "type": "Private",
-   "mode": "Remote",
-   "el": "grad",
-   "sal": 0,
-   "salTxt": "Not disclosed",
-   "exp": 0,
-   "days": 76,
-   "sk": [
-    "Associate Business Development Representative"
-   ],
-   "safe": 0,
-   "ver": 1,
-   "live": 1,
-   "url": "https://jobs.ashbyhq.com/atlan/107864a1-7090-4a0c-9cd5-a1c6478ff2b2",
-   "src": "ashby:atlan"
   },
   {
    "t": "Business Development Representative",
@@ -142,7 +143,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 151,
+   "days": 182,
    "sk": [
     "Business Development Representative"
    ],
