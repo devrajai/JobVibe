@@ -31,6 +31,9 @@ tpl = (root / "template.html").read_text(encoding="utf-8")
 if "/*__SITE_DATA__*/" not in tpl:
     sys.exit("template.html is missing the /*__SITE_DATA__*/ placeholder")
 
+# anything Gemini flagged as asking for money never reaches the page
+live_jobs = [j for j in live_jobs if not j.get("scam")]
+govt_live["jobs"] = [j for j in govt_live.get("jobs", []) if not j.get("scam")]
 jobs = live_jobs + govt_live.get("jobs", []) + data["jobs"]
 pairs = [("JOBS", jobs), ("GOVT", data["govt"]), ("WORKERS", data["workers"]),
          ("COURSES", data["courses"]), ("REVIEWS", data["reviews"])]

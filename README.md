@@ -99,6 +99,23 @@ no server. Leave it empty and the form falls back to the visitor's mail app.
 Either way the submission is also kept on the visitor's device so nothing is
 lost while you set it up.
 
+## Gemini enrichment (optional)
+
+`pipeline/gemini_enrich.py` runs after the fetchers and before the build. It reads
+`GEMINI_API_KEY` from the environment — set it once as a GitHub Actions secret —
+and never puts it anywhere near the page.
+
+For each new listing it fills in the field/category, the minimum education, 2-3
+skills taken from the real text, a one-line plain summary shown on the card, and a
+`scam` flag. Flagged listings are dropped by `build.py` and never rendered.
+
+Cost control, which matters because the free tier is small and the paid tier is
+not: `data/ai-cache.json` is keyed by title + employer, so **each job is sent to
+Gemini exactly once, ever**. Re-runs cost nothing for jobs already done. A run is
+capped at `GEMINI_MAX_PER_RUN` (default 40), backs off on HTTP 429, and exits 0 if
+the key is missing or rejected — the site still builds. Commit `ai-cache.json`;
+without it every run pays again.
+
 ## Deploy free
 
 Pick one; all three are free and give you a subdomain.

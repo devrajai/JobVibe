@@ -1092,6 +1092,7 @@ function card(j){
       <span>🕒 ${j.exp===0?"Fresher OK":j.exp+"+ yr"}</span>
       <span>📍 ${esc(j.mode)}${j.area ? " · " + esc(j.area) : ""}${stateOf(j) !== "All India / Remote" ? " · " + esc(stateOf(j)) : ""}</span>
     </div>
+    ${j.ai ? `<div style="font-size:12.5px;color:#334155;line-height:1.45">${esc(j.ai)}</div>` : ""}
     <div class="skills">${j.sk.map(s=>`<span class="sk">${esc(s)}</span>`).join("")}</div>
     <div class="flags">
       ${j.live?'<span class="flag f-live">● Live · apply direct</span>':''}
