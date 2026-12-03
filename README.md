@@ -116,6 +116,15 @@ capped at `GEMINI_MAX_PER_RUN` (default 40), backs off on HTTP 429, and exits 0 
 the key is missing or rejected — the site still builds. Commit `ai-cache.json`;
 without it every run pays again.
 
+### Reading government notices
+
+`pipeline/gemini_notice.py` downloads the PDF behind each government vacancy,
+extracts its text with `pypdf`, and asks Gemini for four facts: post name,
+number of vacancies, minimum qualification and the closing date. The date is only
+accepted if it parses as a real ISO date in the future — never guessed. Results
+are cached by URL, capped at 8 notices per run, and the listing falls back to
+"check the notice" if anything fails.
+
 ## Deploy free
 
 Pick one; all three are free and give you a subdomain.

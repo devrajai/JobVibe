@@ -52,6 +52,15 @@ jobs:
           GEMINI_MAX_PER_RUN: "40"
         run: python3 pipeline/gemini_enrich.py
 
+      - name: Read government notice PDFs (last dates, vacancies)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NOTICE_MAX_PER_RUN: "8"
+        run: |
+          python3 -m pip install --quiet pypdf
+          python3 pipeline/gemini_notice.py
+
       - name: Rebuild the site
         run: python3 build.py
 
