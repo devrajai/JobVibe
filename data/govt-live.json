@@ -1,7 +1,107 @@
 {
- "fetched": "07 Dec 2026",
+ "fetched": "08 Dec 2026",
  "source": "National Career Service, ncs.gov.in",
  "jobs": [
+  {
+   "t": "Specialist Grade-III (Microbiology or Bacteriology) and Specialist Grade-II (Radio-diagnosis)",
+   "o": "Union Public Service Commission (UPSC)",
+   "cat": "Government",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "grad",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 10,
+   "sk": [
+    "Government",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1796272959763.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-03T04%3A37%3A39Z&amp;se=2028-12-03T04%3A42%3A39Z&amp;sr=b&amp;sp=r&amp;sig=OnKCozQhXGHXA8jYTIc%2FfZgI0GYCLq%2BRzELrZxIMxJM%3D",
+   "date_posted": "2026-11-28",
+   "last_date": null,
+   "vacancies": 8,
+   "source": "National Career Service (ncs.gov.in)"
+  },
+  {
+   "t": "Chief General Manager, Deputy General Manager, Chief Manager, Manager, Deputy Manager and Assistant Manager",
+   "o": "The National Small Industries Corporation Limited (NSIC)",
+   "cat": "Government",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "12",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 17,
+   "sk": [
+    "Government",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1796273398221.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-03T04%3A44%3A58Z&amp;se=2028-12-03T04%3A49%3A58Z&amp;sr=b&amp;sp=r&amp;sig=eKXjSv%2Bd6G4dmeRFwi2dgRmhrQhDdPtmESp9NgjCkfc%3D",
+   "date_posted": "2026-11-21",
+   "last_date": null,
+   "vacancies": 41,
+   "source": "National Career Service (ncs.gov.in)"
+  },
+  {
+   "t": "General Manager, Deputy General Manager, Chief Manager, Deputy Manager and Assistant Manager",
+   "o": "The National Small Industries Corporation Limited (NSIC)",
+   "cat": "Government",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "12",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 17,
+   "sk": [
+    "Government",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1796273258509.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-03T04%3A42%3A38Z&amp;se=2028-12-03T04%3A47%3A38Z&amp;sr=b&amp;sp=r&amp;sig=AU7b%2FNhZy0C2KGupJV15vUYBdZCf5dv1d%2FIUuwzAfbI%3D",
+   "date_posted": "2026-11-21",
+   "last_date": null,
+   "vacancies": 42,
+   "source": "National Career Service (ncs.gov.in)"
+  },
+  {
+   "t": "Financial Adviser and Chief Accounts Officer, Deputy Controller of Accounts, Private Secretary, Tribunal Master/Stenographer Grade-I, Accounts Officer and Junior Accounts Officer",
+   "o": "Armed Forces Tribunal, Principal Bench, New Delhi",
+   "cat": "Government",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "12",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 18,
+   "sk": [
+    "Government",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1796277959313.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-03T06%3A00%3A59Z&amp;se=2028-12-03T06%3A05%3A59Z&amp;sr=b&amp;sp=r&amp;sig=tUeVIN2U%2FcqLR6JoF50%2FktSpJMNkWIcCHgoc1daKKEE%3D",
+   "date_posted": "2026-11-20",
+   "last_date": null,
+   "vacancies": 10,
+   "source": "National Career Service (ncs.gov.in)"
+  },
   {
    "t": "Technical Assistant (T-3) & Senior Technical Assistant (T-4)",
    "o": "Agricultural Scientists Recruitment Board (ASRB), ICAR",
@@ -13,7 +113,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 26,
+   "days": 27,
    "sk": [
     "Central Government",
     "Notification PDF"
@@ -38,7 +138,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 39,
+   "days": 40,
    "sk": [
     "Group A, Group B",
     "Notification PDF"
@@ -63,7 +163,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 58,
+   "days": 59,
    "sk": [
     "Examination Recruitment",
     "Notification PDF"
@@ -88,7 +188,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 59,
+   "days": 60,
    "sk": [
     "Regular",
     "Notification PDF"
@@ -113,7 +213,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 59,
+   "days": 60,
    "sk": [
     "Apprenticeship",
     "Notification PDF"
@@ -138,7 +238,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 60,
+   "days": 61,
    "sk": [
     "Contractual",
     "Notification PDF"
@@ -150,106 +250,6 @@
    "date_posted": "2026-10-08",
    "last_date": null,
    "vacancies": 150,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Junior Research Fellow (JRF)-Mathamatics",
-   "o": "DRDO - CAIR, Bengaluru",
-   "cat": "Teaching",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "pg",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 62,
-   "sk": [
-    "Research Fellowship",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtCAIR06102026.pdf",
-   "date_posted": "2026-10-06",
-   "last_date": null,
-   "vacancies": 1,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Junior Research Fellow (JRF)",
-   "o": "DRDO - DMRL",
-   "cat": "Teaching",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "pg",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 62,
-   "sk": [
-    "Research Fellowship",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtDMRL06102026.pdf",
-   "date_posted": "2026-10-06",
-   "last_date": null,
-   "vacancies": 18,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Senior Project Engineer / Module Lead / Project Leader",
-   "o": "C-DAC",
-   "cat": "IT & Data",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "grad",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 63,
-   "sk": [
-    "Contractual/project",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://careers.cdac.in/post-details/2TYM0X",
-   "date_posted": "2026-10-05",
-   "last_date": null,
-   "vacancies": 15,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Project Technician",
-   "o": "C-DAC",
-   "cat": "Engineering",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "dip",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 63,
-   "sk": [
-    "Contractual/project",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://careers.cdac.in/post-details/ET2T8C",
-   "date_posted": "2026-10-05",
-   "last_date": null,
-   "vacancies": 20,
    "source": "National Career Service (ncs.gov.in)"
   }
  ]
