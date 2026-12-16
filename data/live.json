@@ -1,5 +1,5 @@
 {
- "fetched": "15 Dec 2026",
+ "fetched": "16 Dec 2026",
  "jobs": [
   {
    "t": "Senior Executive Assistant - EPD Leadership",
@@ -12,7 +12,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 12,
+   "days": 13,
    "sk": [
     "Senior Executive Assistant",
     "EPD Leadership"
@@ -34,7 +34,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 19,
+   "days": 20,
    "sk": [
     "AI Native Builder",
     "Frontend"
@@ -56,7 +56,7 @@
    "sal": 0,
    "salTxt": "Not disclosed",
    "exp": 0,
-   "days": 42,
+   "days": 43,
    "sk": [
     "Product Support Specialist"
    ],
@@ -109,28 +109,6 @@
    "live": 1,
    "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
    "src": "ashby:atlan"
-  },
-  {
-   "t": "Forward Deployed Engineer, India",
-   "o": "Notion",
-   "cat": "IT & Data",
-   "city": "Hyderabad, India",
-   "type": "Private",
-   "mode": "Hybrid",
-   "el": "grad",
-   "sal": 0,
-   "salTxt": "Not disclosed",
-   "exp": 0,
-   "days": 91,
-   "sk": [
-    "Forward Deployed Engineer",
-    "India"
-   ],
-   "safe": 0,
-   "ver": 1,
-   "live": 1,
-   "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
-   "src": "ashby:notion"
   },
   {
    "t": "Business Development Representative",
