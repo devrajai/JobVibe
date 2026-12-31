@@ -1,7 +1,32 @@
 {
- "fetched": "30 Dec 2026",
+ "fetched": "31 Dec 2026",
  "source": "National Career Service, ncs.gov.in",
  "jobs": [
+  {
+   "t": "Controller of Examinations",
+   "o": "Pondicherry University",
+   "cat": "Government",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "grad",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 1,
+   "sk": [
+    "Full_time",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fclassifieds%2Fclassified_1798624310189.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-30T09%3A46%3A50Z&amp;se=2028-12-30T09%3A51%3A50Z&amp;sr=b&amp;sp=r&amp;sig=jXl94%2B1gtcmCLHfK%2Bu3tOJp2giBUF3lRD6sKOALnAbs%3D",
+   "date_posted": "2026-12-30",
+   "last_date": null,
+   "vacancies": 1,
+   "source": "National Career Service (ncs.gov.in)"
+  },
   {
    "t": "Principal Engineer (48667), Pune, 5–10 Years Experience",
    "o": "Incedo",
@@ -13,7 +38,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 7,
+   "days": 8,
    "sk": [
     "Private",
     "Notification PDF"
@@ -38,7 +63,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 7,
+   "days": 8,
    "sk": [
     "Private",
     "Notification PDF"
@@ -63,7 +88,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 7,
+   "days": 8,
    "sk": [
     "Private",
     "Notification PDF"
@@ -88,7 +113,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 7,
+   "days": 8,
    "sk": [
     "Private",
     "Notification PDF"
@@ -113,7 +138,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 7,
+   "days": 8,
    "sk": [
     "Private",
     "Notification PDF"
@@ -138,7 +163,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 9,
+   "days": 10,
    "sk": [
     "Indian Legal Service, Group A Gazetted (Recruitment By Selection)",
     "Notification PDF"
@@ -163,7 +188,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 9,
+   "days": 10,
    "sk": [
     "Central Health Service, Group A Gazetted (Recruitment By Selection)",
     "Notification PDF"
@@ -188,7 +213,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 12,
+   "days": 13,
    "sk": [
     "Deputation (Including Short-term Contract)",
     "Notification PDF"
@@ -213,7 +238,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 12,
+   "days": 13,
    "sk": [
     "Central Public Sector Enterprise (Cpse) - Board Level Post",
     "Notification PDF"
@@ -225,31 +250,6 @@
    "date_posted": "2026-12-18",
    "last_date": null,
    "vacancies": 1,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Assistant Commandant - General Duty and Technical (Permanent Appointment) for 2028 Course (CGCAT-2028)",
-   "o": "Indian Coast Guard (Ministry of Defence)",
-   "cat": "Government",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "12",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 19,
-   "sk": [
-    "Government",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1796982209569.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-11T09%3A38%3A29Z&amp;se=2028-12-11T09%3A43%3A29Z&amp;sr=b&amp;sp=r&amp;sig=ejo8stKVJR%2FU2X2ZllRxJSb4vSuhKxK5CBUCmeIoJxs%3D",
-   "date_posted": "2026-12-11",
-   "last_date": null,
-   "vacancies": 119,
    "source": "National Career Service (ncs.gov.in)"
   }
  ]
