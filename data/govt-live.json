@@ -1,7 +1,57 @@
 {
- "fetched": "31 Dec 2026",
+ "fetched": "01 Jan 2027",
  "source": "National Career Service, ncs.gov.in",
  "jobs": [
+  {
+   "t": "RECRUITMENT OF NON-TEACHING POSITIONS - Assistant Registrar",
+   "o": "Pondicherry University",
+   "cat": "Engineering",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "iti",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 1,
+   "sk": [
+    "Full_time",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fclassifieds%2Fclassified_1798696243473.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-31T05%3A45%3A43Z&amp;se=2028-12-31T05%3A50%3A43Z&amp;sr=b&amp;sp=r&amp;sig=bJ7Yu5MUaVH9Ox%2BwPHuHTG12imq%2BS1POENDDkQyJLBM%3D",
+   "date_posted": "2026-12-31",
+   "last_date": null,
+   "vacancies": 3,
+   "source": "National Career Service (ncs.gov.in)"
+  },
+  {
+   "t": "RECRUITMENT OF NON-TEACHING POSITIONS - Deputy Registrar",
+   "o": "Pondicherry University",
+   "cat": "Engineering",
+   "city": "All India",
+   "type": "Government",
+   "mode": "On-site",
+   "el": "iti",
+   "sal": 0,
+   "salTxt": "Government pay level — see notice",
+   "exp": 0,
+   "days": 1,
+   "sk": [
+    "Full_time",
+    "Notification PDF"
+   ],
+   "safe": 0,
+   "ver": 0,
+   "govt": 1,
+   "url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fclassifieds%2Fclassified_1798695960760.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-31T05%3A41%3A00Z&amp;se=2028-12-31T05%3A46%3A00Z&amp;sr=b&amp;sp=r&amp;sig=JALd5CkdEuK6CPbz%2BpsM%2F19ia5p3RbHvuHaZjFePh7M%3D",
+   "date_posted": "2026-12-31",
+   "last_date": null,
+   "vacancies": 1,
+   "source": "National Career Service (ncs.gov.in)"
+  },
   {
    "t": "Controller of Examinations",
    "o": "Pondicherry University",
@@ -13,7 +63,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 1,
+   "days": 2,
    "sk": [
     "Full_time",
     "Notification PDF"
@@ -38,7 +88,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 8,
+   "days": 9,
    "sk": [
     "Private",
     "Notification PDF"
@@ -63,7 +113,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 8,
+   "days": 9,
    "sk": [
     "Private",
     "Notification PDF"
@@ -88,7 +138,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 8,
+   "days": 9,
    "sk": [
     "Private",
     "Notification PDF"
@@ -113,7 +163,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 8,
+   "days": 9,
    "sk": [
     "Private",
     "Notification PDF"
@@ -138,7 +188,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 8,
+   "days": 9,
    "sk": [
     "Private",
     "Notification PDF"
@@ -163,7 +213,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 10,
+   "days": 11,
    "sk": [
     "Indian Legal Service, Group A Gazetted (Recruitment By Selection)",
     "Notification PDF"
@@ -188,7 +238,7 @@
    "sal": 0,
    "salTxt": "Government pay level — see notice",
    "exp": 0,
-   "days": 10,
+   "days": 11,
    "sk": [
     "Central Health Service, Group A Gazetted (Recruitment By Selection)",
     "Notification PDF"
@@ -200,56 +250,6 @@
    "date_posted": "2026-12-21",
    "last_date": null,
    "vacancies": 6,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Assistant Library and Information Officer (Language) - Manipuri, Nepali, Sindhi, Konkani, Bodo, Santhali, Maithili, Dogri (1 post each)",
-   "o": "National Library, Ministry of Culture, Government of India",
-   "cat": "Government",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "12",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 13,
-   "sk": [
-    "Deputation (Including Short-term Contract)",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1797608747810.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-18T15%3A40%3A47Z&amp;se=2028-12-18T15%3A45%3A47Z&amp;sr=b&amp;sp=r&amp;sig=VIyWDO%2BMAhRv2SqPSwi3MZJsFIqtiiEbdt1Q0%2FFG%2F2Y%3D",
-   "date_posted": "2026-12-18",
-   "last_date": null,
-   "vacancies": 8,
-   "source": "National Career Service (ncs.gov.in)"
-  },
-  {
-   "t": "Managing Director",
-   "o": "National Safai Karamcharis Finance & Development Corporation (NSKFDC) - Public Enterprises Selection Board (PESB), Dept. of Personnel & Training, Govt. of India",
-   "cat": "Gig & Local",
-   "city": "All India",
-   "type": "Government",
-   "mode": "On-site",
-   "el": "10",
-   "sal": 0,
-   "salTxt": "Government pay level — see notice",
-   "exp": 0,
-   "days": 13,
-   "sk": [
-    "Central Public Sector Enterprise (Cpse) - Board Level Post",
-    "Notification PDF"
-   ],
-   "safe": 0,
-   "ver": 0,
-   "govt": 1,
-   "url": "https://ncsdocsstorageb.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1797609742936.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-12-18T15%3A57%3A22Z&amp;se=2028-12-18T16%3A02%3A22Z&amp;sr=b&amp;sp=r&amp;sig=T9F3uGNcuDn3R28qRAyXIEToDO1sLGVwiACJ%2B8OIpXY%3D",
-   "date_posted": "2026-12-18",
-   "last_date": null,
-   "vacancies": 1,
    "source": "National Career Service (ncs.gov.in)"
   }
  ]
